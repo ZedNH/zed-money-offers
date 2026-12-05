@@ -1,0 +1,5104 @@
+{
+  "https://offer-finder.com/api/brands": {
+    "lastModified": "Sat, 05 Dec 2026 02:59:49 GMT"
+  },
+  "https://offer-finder.com/api/offer-locations": {
+    "lastModified": "Sat, 05 Dec 2026 02:59:50 GMT"
+  },
+  "https://offer-finder.com/": {
+    "lastModified": "Sat, 14 Nov 2026 03:51:51 GMT"
+  },
+  "https://offer-finder.com/campaigns?mega_campaign_slug=payment-means-bkash": {
+    "lastModified": "Sat, 14 Nov 2026 03:51:53 GMT"
+  },
+  "https://offer-finder.com/campaigns?mega_campaign_slug=payment-means-bkash-campaign": {
+    "lastModified": "Sun, 27 Sep 2026 22:14:46 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=lifestyle": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:03 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=food-beverage": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:00 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=grocery": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:05 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=home-decor": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:06 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=online-shopping": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:07 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=ticket-travel": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:09 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=entertainment": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:02 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=healthcare": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:11 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=education": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:12 GMT"
+  },
+  "https://offer-finder.com/campaigns?category_slug=miscellaneous": {
+    "lastModified": "Sat, 14 Nov 2026 03:52:14 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a94395492a1c.jpg": {
+    "etag": "\"27d8e-65a4437cb27c6\"",
+    "lastModified": "Sun, 30 Aug 2026 14:08:20 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a9672aa0dd9f.jpg": {
+    "etag": "\"27d39-65a6627235cd9\"",
+    "lastModified": "Tue, 01 Sep 2026 06:37:30 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a965824aa8c1.jpg": {
+    "etag": "\"37d0f-65a649275fa77\"",
+    "lastModified": "Tue, 01 Sep 2026 04:44:20 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a9656d4006e2.jpg": {
+    "etag": "\"4139d-65a647e64649a\"",
+    "lastModified": "Tue, 01 Sep 2026 04:38:44 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a965515c7719.jpg": {
+    "etag": "\"1dc98-65a6463cc2724\"",
+    "lastModified": "Tue, 01 Sep 2026 04:31:17 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a9652ac574ae.jpg": {
+    "etag": "\"287ba-65a643efe7858\"",
+    "lastModified": "Tue, 01 Sep 2026 04:21:00 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a958d8e15dac.jpg": {
+    "etag": "\"2a460-65a587f355dd1\"",
+    "lastModified": "Mon, 31 Aug 2026 14:19:58 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a9574031363f.jpg": {
+    "etag": "\"29137-65a56f973fdb0\"",
+    "lastModified": "Mon, 31 Aug 2026 12:30:59 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a957280c806a.jpg": {
+    "etag": "\"2e9d0-65a56e26e2057\"",
+    "lastModified": "Mon, 31 Aug 2026 12:24:32 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a956e237ab01.jpg": {
+    "etag": "\"1eea5-65a569fd53a65\"",
+    "lastModified": "Mon, 31 Aug 2026 12:05:55 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a9567e7eeb23.jpg": {
+    "etag": "\"35982-65a5640bb738e\"",
+    "lastModified": "Mon, 31 Aug 2026 11:39:19 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a78738e369e8.jpg": {
+    "etag": "\"1ef31-6589c713cea11\"",
+    "lastModified": "Sun, 09 Aug 2026 12:33:18 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a787888b12ae.jpg": {
+    "etag": "\"260e3-6589cbd344554\"",
+    "lastModified": "Sun, 09 Aug 2026 12:54:32 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a7c7846c8ee3.jpg": {
+    "etag": "\"2c037-658d9c246ad40\"",
+    "lastModified": "Wed, 12 Aug 2026 13:42:30 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a5794f321d65.jpg": {
+    "etag": "\"1dd39-656a6e48b00cb\"",
+    "lastModified": "Wed, 15 Jul 2026 14:10:59 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a96577e5e078.jpg": {
+    "etag": "\"36355-65a64888c3cbc\"",
+    "lastModified": "Tue, 01 Sep 2026 04:41:34 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a69a5bd28fca.jpg": {
+    "etag": "\"20e81-657ba8d39b870\"",
+    "lastModified": "Wed, 29 Jul 2026 07:03:25 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a8a94107ab30.jpg": {
+    "etag": "\"26bcc-659b109c8cfd8\"",
+    "lastModified": "Sun, 23 Aug 2026 06:32:48 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a96d39626a99.jpg": {
+    "etag": "\"20c44-65a6bee0dfcc7\"",
+    "lastModified": "Tue, 01 Sep 2026 13:31:02 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a96bd98e391f.jpg": {
+    "etag": "\"10f92-65a6a9e86d026\"",
+    "lastModified": "Tue, 01 Sep 2026 11:57:12 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a58a193bb877.jpg": {
+    "etag": "\"256ca-656b6e77903ed\"",
+    "lastModified": "Thu, 16 Jul 2026 09:17:07 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a6709ecb82b6.jpg": {
+    "etag": "\"298b2-65792bf30d666\"",
+    "lastModified": "Mon, 27 Jul 2026 07:34:04 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a670e30e6cad.jpg": {
+    "etag": "\"28a31-65793004a595a\"",
+    "lastModified": "Mon, 27 Jul 2026 07:52:16 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a6753c368947.jpg": {
+    "etag": "\"22415-6579725e0c0b0\"",
+    "lastModified": "Mon, 27 Jul 2026 12:49:07 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a676adc44325.jpg": {
+    "etag": "\"1cbe0-65798864fb2cc\"",
+    "lastModified": "Mon, 27 Jul 2026 14:27:40 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a79d4f761f0b.jpg": {
+    "etag": "\"1f7d7-658b181dc0b6a\"",
+    "lastModified": "Mon, 10 Aug 2026 13:41:11 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a7b031c19518.jpg": {
+    "etag": "\"208a0-658c3843394c2\"",
+    "lastModified": "Tue, 11 Aug 2026 11:10:20 GMT"
+  },
+  "https://offer-finder.com/campaigns?mega_campaign_slug=delay-and-youll-miss-the-deal": {
+    "lastModified": "Sun, 27 Sep 2026 22:14:45 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/01M39SGZWFGRFE5EGZGSG2FZ9Y.jpg": {
+    "etag": "\"11a72-65c3a8bb24845\"",
+    "lastModified": "Thu, 24 Sep 2026 13:26:21 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6ab513afe899e.jpg": {
+    "etag": "\"255be-65c3983a79412\"",
+    "lastModified": "Thu, 24 Sep 2026 12:12:31 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6ab513e484912.jpg": {
+    "etag": "\"250f8-65c3986ca0b3a\"",
+    "lastModified": "Thu, 24 Sep 2026 12:13:24 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6ab51523676bd.jpg": {
+    "etag": "\"28acc-65c3999cbc624\"",
+    "lastModified": "Thu, 24 Sep 2026 12:18:43 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aa95196c130c.jpg": {
+    "etag": "\"2231c-65b8619332535\"",
+    "lastModified": "Tue, 15 Sep 2026 14:09:26 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aa80d062b51f.jpg": {
+    "etag": "\"30c0a-65b72c0bb8363\"",
+    "lastModified": "Mon, 14 Sep 2026 15:04:38 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aa8ec6958e0a.jpg": {
+    "etag": "\"2af65-65b80115abb32\"",
+    "lastModified": "Tue, 15 Sep 2026 06:57:45 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/01M1KJ7FR19EC8BSM74C2FPRW1.jpg": {
+    "etag": "\"2b00a-65a92e3a2205c\"",
+    "lastModified": "Thu, 03 Sep 2026 11:59:51 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aa8e9273d4f6.jpg": {
+    "etag": "\"2ddb8-65b7fdfa32d77\"",
+    "lastModified": "Tue, 15 Sep 2026 06:43:51 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/01M2N06NE573ZDPKETD3468RJC.jpg": {
+    "etag": "\"29f17-65b981d070d47\"",
+    "lastModified": "Wed, 16 Sep 2026 11:39:00 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aaa782a5b648.jpg": {
+    "etag": "\"2a460-65b97a8149565\"",
+    "lastModified": "Wed, 16 Sep 2026 11:06:18 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aaa95a045941.jpg": {
+    "etag": "\"4439b-65b99699d0224\"",
+    "lastModified": "Wed, 16 Sep 2026 13:12:00 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aaa712dd4216.jpg": {
+    "etag": "\"2505f-65b973d7a27ff\"",
+    "lastModified": "Wed, 16 Sep 2026 10:36:29 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aaa713e8d9d6.jpg": {
+    "etag": "\"2819b-65b973e792691\"",
+    "lastModified": "Wed, 16 Sep 2026 10:36:46 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aaaa849499f5.jpg": {
+    "etag": "\"1d0bf-65b9a86587ede\"",
+    "lastModified": "Wed, 16 Sep 2026 14:31:37 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aa8e928e5424.jpg": {
+    "etag": "\"2eddd-65b7fdfbceee4\"",
+    "lastModified": "Tue, 15 Sep 2026 06:43:52 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aa926457f18a.jpg": {
+    "etag": "\"23d4d-65b83843a4d72\"",
+    "lastModified": "Tue, 15 Sep 2026 11:04:37 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aaa7f02b5b48.jpg": {
+    "etag": "\"4139d-65b981087a077\"",
+    "lastModified": "Wed, 16 Sep 2026 11:35:30 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6a9951cea4604.jpg": {
+    "etag": "\"2bf00-65a91f887d62e\"",
+    "lastModified": "Thu, 03 Sep 2026 10:54:06 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/01M1KPR3PMZFMRHTG44F7QFWJZ.jpg": {
+    "etag": "\"26954-65a93fe19ef74\"",
+    "lastModified": "Thu, 03 Sep 2026 13:18:50 GMT"
+  },
+  "https://offer-finder.com/campaigns?mega_campaign_slug=amazing-deals-on-shopping": {
+    "lastModified": "Sat, 14 Nov 2026 03:51:54 GMT"
+  },
+  "https://offer-finder.com/campaigns?mega_campaign_slug=amazing-deals-on-outing": {
+    "lastModified": "Sat, 14 Nov 2026 03:51:56 GMT"
+  },
+  "https://offer-finder.com/campaigns?mega_campaign_slug=amazing-deals-on-travel": {
+    "lastModified": "Sat, 14 Nov 2026 03:51:57 GMT"
+  },
+  "https://offer-finder.com/campaigns?mega_campaign_slug=amazing-week-offers-for-wedding-season": {
+    "lastModified": "Sat, 14 Nov 2026 03:51:59 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6af306ce14db2.png": {
+    "etag": "\"b2f4b-65feaca961f0c\"",
+    "lastModified": "Tue, 10 Nov 2026 11:58:06 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6af326d6e5a9f.png": {
+    "etag": "\"b9f6b-65fecb3653e14\"",
+    "lastModified": "Tue, 10 Nov 2026 14:14:46 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6af329f52878d.png": {
+    "etag": "\"b3a34-65fece2f930ec\"",
+    "lastModified": "Tue, 10 Nov 2026 14:28:05 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6af32a9484e7d.png": {
+    "etag": "\"a1003-65fecec791c63\"",
+    "lastModified": "Tue, 10 Nov 2026 14:30:44 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6af32be182e3a.png": {
+    "etag": "\"a1c38-65fed00522a53\"",
+    "lastModified": "Tue, 10 Nov 2026 14:36:17 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/ohtjshR985tAk7nzxnVbJlZHQhI4nImqgmO7Q2dE.jpg": {
+    "etag": "\"2bb49-65fff927dc7ad\"",
+    "lastModified": "Wed, 11 Nov 2026 12:45:39 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aec9c4316d32.jpg": {
+    "etag": "\"1e712-65f88e35ec47f\"",
+    "lastModified": "Thu, 05 Nov 2026 15:09:55 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aed18f04a97d.jpg": {
+    "etag": "\"21186-65f9051c8c623\"",
+    "lastModified": "Fri, 06 Nov 2026 00:01:52 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6af47a92d8ba3.jpg": {
+    "etag": "\"1e8e6-66000f353d4c4\"",
+    "lastModified": "Wed, 11 Nov 2026 14:24:18 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6ae20b816ba91.jpg": {
+    "etag": "\"1d9ef-65ee7ac0fdda8\"",
+    "lastModified": "Wed, 28 Oct 2026 14:49:37 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6ae2dd8fcfc1f.jpg": {
+    "etag": "\"22f11-65ef431443e94\"",
+    "lastModified": "Thu, 29 Oct 2026 05:45:51 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6ae32a4ed070f.jpg": {
+    "etag": "\"21dc5-65ef8c451b735\"",
+    "lastModified": "Thu, 29 Oct 2026 11:13:18 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6ae3454fcf7aa.jpg": {
+    "etag": "\"1e833-65efa605daa19\"",
+    "lastModified": "Thu, 29 Oct 2026 13:08:31 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aeafcf3d0256.jpg": {
+    "etag": "\"183c2-65f70223fe5ab\"",
+    "lastModified": "Wed, 04 Nov 2026 09:37:55 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aeb00eb91bfa.jpg": {
+    "etag": "\"17925-65f705ecaed90\"",
+    "lastModified": "Wed, 04 Nov 2026 09:54:51 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aeb28eaab0c2.jpg": {
+    "etag": "\"16b6a-65f72c1173fe4\"",
+    "lastModified": "Wed, 04 Nov 2026 12:45:30 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aeb2b09197c4.jpg": {
+    "etag": "\"1ba52-65f72e16baca3\"",
+    "lastModified": "Wed, 04 Nov 2026 12:54:33 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aeb2cb2d026c.jpg": {
+    "etag": "\"177b8-65f72facc138b\"",
+    "lastModified": "Wed, 04 Nov 2026 13:01:38 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aec9e3dd675c.jpg": {
+    "etag": "\"1ee31-65f890193b12a\"",
+    "lastModified": "Thu, 05 Nov 2026 15:18:21 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aec9dda019f1.jpg": {
+    "etag": "\"22ca1-65f88fb9fc510\"",
+    "lastModified": "Thu, 05 Nov 2026 15:16:42 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aec9d59abaa9.jpg": {
+    "etag": "\"27b5a-65f88f3fa0382\"",
+    "lastModified": "Thu, 05 Nov 2026 15:14:33 GMT"
+  },
+  "https://offer-finder.com/storage/campaigns/banner-row-2-6aeb99ec3394e.jpg": {
+    "etag": "\"26b7f-65f797d6c8cf4\"",
+    "lastModified": "Wed, 04 Nov 2026 20:47:40 GMT"
+  },
+  "https://www.dutchbanglabank.com/rocket/rocket.html": {
+    "etag": "W/\"35627-1778389868000\"",
+    "lastModified": "Sun, 10 May 2026 05:11:08 GMT"
+  },
+  "https://www.mutualtrustbank.com/": {
+    "lastModified": "Sun, 22 Nov 2026 23:59:20 GMT"
+  },
+  "https://www.mutualtrustbank.com/cards/card-offers/": {
+    "lastModified": "Mon, 23 Nov 2026 02:32:18 GMT"
+  },
+  "https://www.mutualtrustbank.com/cards/card-offers-for-coxs-bazar/": {
+    "lastModified": "Mon, 23 Nov 2026 02:32:18 GMT"
+  },
+  "https://www.mutualtrustbank.com/mtb-offers/": {
+    "lastModified": "Mon, 23 Nov 2026 00:59:29 GMT"
+  },
+  "https://www.mutualtrustbank.com/mtb-privilege-banking/": {
+    "lastModified": "Mon, 23 Nov 2026 00:10:35 GMT"
+  },
+  "https://www.sc.com/bd/": {
+    "etag": "\"56c137e7d611926c63e4f83534bb0132\"",
+    "lastModified": "Tue, 24 Nov 2026 07:55:31 GMT"
+  },
+  "https://www.sc.com/bd/promotions/": {
+    "etag": "\"182782b6474d5b0ee115f2fd133ec86a\"",
+    "lastModified": "Mon, 30 Nov 2026 01:25:24 GMT"
+  },
+  "https://www.sc.com/bd/promotions/national-integrity-strategy/": {
+    "etag": "\"f29fa9fe9f9b0ddc5144729816358910\"",
+    "lastModified": "Thu, 19 Nov 2026 02:09:03 GMT"
+  },
+  "https://www.sc.com/bd/promotions/citizen-charter/": {
+    "etag": "\"0b35ffd869bf31efe2fc19a854242e4d\"",
+    "lastModified": "Mon, 23 Nov 2026 01:41:21 GMT"
+  },
+  "https://www.sc.com/bd/promotions/right-to-information/": {
+    "etag": "\"455f6ae13f1d7fdd8fb2fd01571f0906\"",
+    "lastModified": "Mon, 23 Nov 2026 01:27:06 GMT"
+  },
+  "https://www.sc.com/hk/promotions/credit-cards/new-reward-redemption/": {
+    "etag": "W/\"4e304-661dab5e2ef38-gzip\"",
+    "lastModified": "Sat, 05 Dec 2026 03:37:22 GMT"
+  },
+  "https://www.sc.com/hk/zh/promotions/credit-cards/new-reward-redemption/": {
+    "etag": "\"4ece5-661d7e250fdb0-gzip\"",
+    "lastModified": "Sat, 05 Dec 2026 00:15:03 GMT"
+  },
+  "https://www.sc.com/hk/deposits/marathon-savings-account/?intcid=web_listing-sc_com_top_nav-na-staticmedia_others-sng-na-banking_promotile_marathon_savings_account-sc_com_organic-hk-en": {
+    "etag": "\"4bb96-661d51216334c-gzip\"",
+    "lastModified": "Fri, 04 Dec 2026 20:53:39 GMT"
+  },
+  "https://www.sc.com/hk/deposits/savings-promotion/": {
+    "etag": "\"41559-661d59ec43dcf-gzip\"",
+    "lastModified": "Fri, 04 Dec 2026 21:32:59 GMT"
+  },
+  "https://www.sc.com/hk/deposits/time-deposits-promotion/": {
+    "etag": "\"428c0-661d8da1199ae-gzip\"",
+    "lastModified": "Sat, 05 Dec 2026 01:24:19 GMT"
+  },
+  "https://www.sc.com/hk/credit-cards/cathay/?intcid=web_listing-sc_com_top_nav-na-staticmedia_others-sng-na-cc_promotile_cxam-sc_com_organic-hk-en": {
+    "etag": "\"b799562e8157cde360611fc49429e45d\"",
+    "lastModified": "Thu, 03 Dec 2026 15:27:44 GMT"
+  },
+  "https://www.sc.com/hk/promotions/the-good-life-year-round-offers/?intcid=web_listing-sc_com_top_nav-na-staticmedia_others-sng-na-cc_the_good_life_year_round_offers-sc_com_organic-hk-en": {
+    "etag": "\"0069a7edff9f2dd6b0da4cf4a25f819a\"",
+    "lastModified": "Thu, 03 Dec 2026 09:57:26 GMT"
+  },
+  "https://www.sc.com/hk/credit-cards/offers/?intcid=web_listing-sc_com_top_nav-na-staticmedia_others-sng-na-cc_view_all_credit_card_promotions-sc_com_organic-hk-en": {
+    "etag": "\"4bcc3-661d51beccc93-gzip\"",
+    "lastModified": "Fri, 04 Dec 2026 20:56:24 GMT"
+  },
+  "https://www.sc.com/hk/promotions/credit-cards/new-reward-redemption/?intcid=web_listing-sc_com_top_nav-na-staticmedia_others-sng-na-cc_360_rewards-sc_com_organic-hk-en": {
+    "etag": "\"4e304-661d510f7c1e1-gzip\"",
+    "lastModified": "Fri, 04 Dec 2026 20:53:20 GMT"
+  },
+  "https://www.sc.com/bd/promotions/bancassurance/": {
+    "etag": "\"822560b18e2d5edbc0431b760b4f78ed\"",
+    "lastModified": "Thu, 18 Jun 2026 02:19:57 GMT"
+  },
+  "https://www.sc.com/bd/priority/priority-grande-benefits/": {
+    "etag": "\"1739a4d614e13af46d3b580f17e78f18\"",
+    "lastModified": "Thu, 18 Jun 2026 02:21:37 GMT"
+  },
+  "https://www.dutchbanglabank.com/": {
+    "etag": "W/\"54450-1794896569000\"",
+    "lastModified": "Tue, 17 Nov 2026 06:22:49 GMT"
+  },
+  "https://www.hsbc.com.bd/": {
+    "lastModified": "Fri, 04 Dec 2026 16:51:43 GMT"
+  },
+  "https://abbl.com/": {
+    "lastModified": "Thu, 03 Dec 2026 06:08:22 GMT"
+  },
+  "https://abbl.com/offers/": {
+    "lastModified": "Thu, 03 Dec 2026 06:08:50 GMT"
+  },
+  "https://abbl.com/wp-content/uploads/2022/03/Offers-from-Hotels_as-of-March-21-2022.xlsx": {
+    "lastModified": "Tue, 22 Mar 2022 13:06:58 GMT"
+  },
+  "https://jamunabankbd.com/wp-content/themes/finbank/assets/css/module-css/06-partner-section.css?ver=7.1.4": {
+    "etag": "\"87a-654202dea574c-gzip\"",
+    "lastModified": "Sat, 13 Jun 2026 10:37:26 GMT"
+  },
+  "https://www.sjiblbd.com/images/card/Qurbani-Campaign-20252.jpg": {
+    "lastModified": "Tue, 27 May 2025 12:46:11 GMT"
+  },
+  "https://www.sjiblbd.com/file/card/FAQ_of_Eid-Ul-Azha_Cashback_Campaign_2026.pdf": {
+    "lastModified": "Tue, 19 May 2026 10:08:37 GMT"
+  },
+  "https://www.sjiblbd.com/file/card/FAQ_of_Eid-Ul-Fitr_Cashback_Campaign_2026.pdf": {
+    "lastModified": "Wed, 18 Feb 2026 06:40:21 GMT"
+  },
+  "https://www.sjiblbd.com/file/card/FAQ_of_Eid-ul-Fitr_Lifestyle_Cashback_Campaign_2026.pdf": {
+    "lastModified": "Wed, 18 Feb 2026 11:31:08 GMT"
+  },
+  "https://www.sjiblbd.com/file/card/Super_Shop_Cashback_Campaign.pdf": {
+    "lastModified": "Mon, 26 May 2025 10:14:41 GMT"
+  },
+  "https://www.sjiblbd.com/file/card/Lifestyle_Cashback_Campaign.pdf": {
+    "lastModified": "Tue, 04 Mar 2025 17:32:43 GMT"
+  },
+  "https://www.standardbankbd.com/": {
+    "etag": "\"rfa4esqdpw8qu\""
+  },
+  "https://www.lankabangla.com/": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/eid-ul-fitr-offer/": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/durga-puja-offer/": {
+    "lastModified": "Mon, 23 Nov 2026 01:50:33 GMT"
+  },
+  "https://www.lankabangla.com/eid-ul-adha-offer/": {
+    "lastModified": "Mon, 23 Nov 2026 01:53:14 GMT"
+  },
+  "https://www.lankabangla.com/december-offer/": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/valentines-day-offer/": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/wedding-campaign/": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/promotions/": {
+    "lastModified": "Sun, 22 Nov 2026 23:09:04 GMT"
+  },
+  "https://www.lankabangla.com/lankabangla-finance-plc-recently-celebrated-the-remarkable-success-of-the-beacon-bound-liability-mobilization-campaign/": {
+    "lastModified": "Mon, 23 Nov 2026 01:02:08 GMT"
+  },
+  "https://www.lankabangla.com/durga-puja-offer/www.crocodilebd.com": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/eid-ul-adha-offer/www.waltonbd.com": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/eid-ul-adha-offer/www.furniturebari.com": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/eid-ul-adha-offer/www.singerbd.com": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/eid-ul-adha-offer/www.shop.rangs.com.bd": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://www.lankabangla.com/eid-ul-adha-offer/www.startech.com.bd": {
+    "lastModified": "Sun, 22 Nov 2026 23:07:00 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a": {
+    "lastModified": "Sat, 05 Dec 2026 02:59:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b": {
+    "lastModified": "Sat, 05 Dec 2026 02:59:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c": {
+    "lastModified": "Sat, 05 Dec 2026 02:59:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d": {
+    "lastModified": "Sat, 05 Dec 2026 02:59:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e": {
+    "lastModified": "Sat, 05 Dec 2026 02:59:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f": {
+    "lastModified": "Sat, 05 Dec 2026 02:59:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ac": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ca": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ad": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=da": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ae": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ea": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=af": {
+    "lastModified": "Sat, 05 Dec 2026 03:00:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fa": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ag": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ga": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ah": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ha": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ai": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ia": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aj": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ja": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ak": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ka": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=al": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=la": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=am": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ma": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=an": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=na": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ao": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oa": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ap": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pa": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aq": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qa": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:33 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ar": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ra": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=as": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sa": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=at": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:42 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ta": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=au": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ua": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=av": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=va": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aw": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wa": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ax": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xa": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ay": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ya": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=az": {
+    "lastModified": "Sat, 05 Dec 2026 03:01:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=za": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a0": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a1": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a2": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a3": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a4": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a5": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a6": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a7": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a8": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=a9": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9a": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bb": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bc": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cb": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bd": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=db": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=be": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eb": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bf": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fb": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bg": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gb": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bh": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hb": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bi": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ib": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bj": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jb": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bk": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kb": {
+    "lastModified": "Sat, 05 Dec 2026 03:02:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bl": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bm": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bn": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bo": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ob": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bp": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bq": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=br": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bs": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bt": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bu": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ub": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bv": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bw": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bx": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=by": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bz": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zb": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b0": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0b": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b1": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1b": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b2": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2b": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b3": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3b": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b4": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4b": {
+    "lastModified": "Sat, 05 Dec 2026 03:03:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b5": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5b": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b6": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6b": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b7": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7b": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b8": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8b": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=b9": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9b": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cd": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ce": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ec": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cf": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cg": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ch": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ci": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ic": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cj": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ck": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cl": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cm": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cn": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=co": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cp": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cq": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qc": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cr": {
+    "lastModified": "Sat, 05 Dec 2026 03:04:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cs": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:03 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ct": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cu": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cv": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cw": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cx": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cy": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cz": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zc": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c0": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c1": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c2": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c3": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c4": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c5": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c6": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c7": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c8": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=c9": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9c": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dd": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=de": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ed": {
+    "lastModified": "Sat, 05 Dec 2026 03:05:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=df": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dg": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dh": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=di": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=id": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dj": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dk": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dl": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ld": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dm": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=md": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dn": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=do": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=od": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dp": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dq": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dr": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ds": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dt": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=td": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=du": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ud": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dv": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dw": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dx": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dy": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yd": {
+    "lastModified": "Sat, 05 Dec 2026 03:06:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dz": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zd": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d0": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:06 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d1": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d2": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d3": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d4": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d5": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d6": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d7": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d8": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=d9": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9d": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ee": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ef": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fe": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eg": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ge": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eh": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=he": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ei": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ie": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ej": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=je": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:48 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ek": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ke": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=el": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=le": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=em": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=me": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=en": {
+    "lastModified": "Sat, 05 Dec 2026 03:07:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ne": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eo": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oe": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ep": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pe": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eq": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qe": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=er": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=re": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=es": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=se": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=et": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=te": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eu": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ue": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ev": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ve": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ew": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=we": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ex": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xe": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ey": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ye": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ez": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ze": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e0": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0e": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e1": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1e": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e2": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2e": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e3": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3e": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e4": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4e": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e5": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5e": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e6": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6e": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e7": {
+    "lastModified": "Sat, 05 Dec 2026 03:08:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7e": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e8": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8e": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=e9": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9e": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ff": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fg": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fh": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fi": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=if": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fj": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fk": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fl": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fm": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fn": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fo": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=of": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fp": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fq": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fr": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fs": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ft": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fu": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fv": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fw": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wf": {
+    "lastModified": "Sat, 05 Dec 2026 03:09:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fx": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xf": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fy": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yf": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fz": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zf": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f0": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f1": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f2": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f3": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f4": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f5": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f6": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f7": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f8": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=f9": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9f": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gg": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gh": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hg": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gi": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ig": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gj": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jg": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gk": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kg": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gl": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lg": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gm": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mg": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gn": {
+    "lastModified": "Sat, 05 Dec 2026 03:10:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ng": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=go": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=og": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gp": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gq": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gr": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gs": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gt": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gu": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ug": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gv": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gw": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gx": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gy": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gz": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zg": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g0": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0g": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g1": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1g": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g2": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2g": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g3": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3g": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g4": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4g": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:51 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g5": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5g": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g6": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6g": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g7": {
+    "lastModified": "Sat, 05 Dec 2026 03:11:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7g": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g8": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8g": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=g9": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9g": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hi": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ih": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hj": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hk": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:15 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hl": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hm": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hn": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ho": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hp": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ph": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hq": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hr": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hs": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ht": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=th": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hu": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hv": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hw": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hx": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hy": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yh": {
+    "lastModified": "Sat, 05 Dec 2026 03:12:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hz": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zh": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h0": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h1": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h2": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h3": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h4": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h5": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h6": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h7": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h8": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=h9": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9h": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ii": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ij": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ji": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ik": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ki": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=il": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=li": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=im": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mi": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=in": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ni": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=io": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oi": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ip": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pi": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iq": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qi": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ir": {
+    "lastModified": "Sat, 05 Dec 2026 03:13:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ri": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=is": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=si": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=it": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ti": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iu": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ui": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iv": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vi": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iw": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wi": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ix": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xi": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iy": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yi": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iz": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zi": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i0": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i1": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i2": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i3": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:36 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i4": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i5": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i6": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i7": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i8": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=i9": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9i": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jj": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jk": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kj": {
+    "lastModified": "Sat, 05 Dec 2026 03:14:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jl": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jm": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jn": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jo": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jp": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jq": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jr": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=js": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jt": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ju": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jv": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jw": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jx": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jy": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jz": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zj": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j0": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0j": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j1": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1j": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j2": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:51 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2j": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j3": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3j": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j4": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4j": {
+    "lastModified": "Sat, 05 Dec 2026 03:15:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j5": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5j": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j6": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6j": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j7": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7j": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j8": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8j": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=j9": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9j": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kl": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=km": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kn": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ko": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ok": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kp": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kq": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kr": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ks": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kt": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ku": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kv": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kw": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kx": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ky": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yk": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kz": {
+    "lastModified": "Sat, 05 Dec 2026 03:16:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zk": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k0": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k1": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k2": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k3": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k4": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k5": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k6": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k7": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k8": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=k9": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9k": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ll": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lm": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ml": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ln": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nl": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lo": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ol": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lp": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pl": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lq": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ql": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lr": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rl": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ls": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sl": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lt": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tl": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lu": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ul": {
+    "lastModified": "Sat, 05 Dec 2026 03:17:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lv": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vl": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lw": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wl": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lx": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xl": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ly": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yl": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lz": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zl": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l0": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l1": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l2": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l3": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l4": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l5": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l6": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l7": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l8": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=l9": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9l": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mm": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mn": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nm": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mo": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=om": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mp": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pm": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mq": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qm": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mr": {
+    "lastModified": "Sat, 05 Dec 2026 03:18:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rm": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ms": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sm": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mt": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tm": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mu": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=um": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mv": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vm": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mw": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wm": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mx": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xm": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=my": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ym": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mz": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zm": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m0": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m1": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m2": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m3": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m4": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m5": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m6": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m7": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m8": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=m9": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9m": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nn": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=no": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=on": {
+    "lastModified": "Sat, 05 Dec 2026 03:19:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=np": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nq": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nr": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ns": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nt": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nu": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=un": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nv": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nw": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nx": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ny": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nz": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zn": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n0": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n1": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n2": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n3": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n4": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n5": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n6": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n7": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n8": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8n": {
+    "lastModified": "Sat, 05 Dec 2026 03:20:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=n9": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9n": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oo": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=op": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=po": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oq": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qo": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=or": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ro": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=os": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=so": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ot": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=to": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ou": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uo": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ov": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vo": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ow": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wo": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ox": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xo": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oy": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yo": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oz": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zo": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o0": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0o": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o1": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1o": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o2": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2o": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o3": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3o": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o4": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4o": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o5": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5o": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o6": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6o": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o7": {
+    "lastModified": "Sat, 05 Dec 2026 03:21:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7o": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o8": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8o": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=o9": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9o": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pq": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pr": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ps": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pt": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pu": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=up": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pv": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pw": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=px": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=py": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pz": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zp": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p0": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0p": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p1": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1p": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p2": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2p": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p3": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3p": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p4": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4p": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p5": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5p": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p6": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6p": {
+    "lastModified": "Sat, 05 Dec 2026 03:22:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p7": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7p": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p8": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8p": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=p9": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9p": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qr": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rr": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rs": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sr": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rt": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tr": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ru": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ur": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rv": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vr": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rw": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wr": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rx": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xr": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ry": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yr": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rz": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zr": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r0": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r1": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r2": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r3": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r4": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r5": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r6": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r7": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r8": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8r": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=r9": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9r": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qs": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ss": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=st": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ts": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=su": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=us": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sv": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vs": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sw": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ws": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sx": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xs": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sy": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ys": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sz": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zs": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s0": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s1": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s2": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s3": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s4": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s5": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s6": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s7": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s8": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=s9": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9s": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qt": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tt": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tu": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ut": {
+    "lastModified": "Sat, 05 Dec 2026 03:25:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tv": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vt": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tw": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wt": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tx": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xt": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ty": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yt": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tz": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zt": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t0": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t1": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t2": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t3": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t4": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t5": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t6": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t7": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t8": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=t9": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9t": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qu": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uu": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uv": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vu": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uw": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wu": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ux": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xu": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uy": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yu": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uz": {
+    "lastModified": "Sat, 05 Dec 2026 03:26:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zu": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u0": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u1": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u2": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u3": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u4": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u5": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u6": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u7": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u8": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=u9": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9u": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qv": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vv": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vw": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wv": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vx": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xv": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vy": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yv": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vz": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zv": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v0": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0v": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v1": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1v": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v2": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2v": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v3": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3v": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v4": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4v": {
+    "lastModified": "Sat, 05 Dec 2026 03:27:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v5": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5v": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v6": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6v": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v7": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7v": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v8": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8v": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=v9": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9v": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qw": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ww": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wx": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xw": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wy": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yw": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wz": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zw": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w0": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w1": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w2": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w3": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w4": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w5": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w6": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w7": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w8": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=w9": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9w": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qx": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xx": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xy": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yx": {
+    "lastModified": "Sat, 05 Dec 2026 03:28:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xz": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zx": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x0": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x1": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x2": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x3": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x4": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x5": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x6": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x7": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x8": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=x9": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9x": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qy": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yy": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yz": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zy": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y0": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0y": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y1": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1y": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y2": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2y": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y3": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3y": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y4": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4y": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y5": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5y": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y6": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6y": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y7": {
+    "lastModified": "Sat, 05 Dec 2026 03:29:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7y": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y8": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8y": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=y9": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9y": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qz": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zz": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z0": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z1": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z2": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z3": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z4": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z5": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z6": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z7": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z8": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=z9": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9z": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aba": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aab": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abb": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abc": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abd": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abe": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abf": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abg": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abh": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abi": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abj": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abk": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abl": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abm": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abn": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nab": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abo": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abp": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abq": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abr": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abs": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abt": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abu": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abv": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abw": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abx": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aby": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=abz": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab0": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0ab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab1": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1ab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab2": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2ab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab3": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3ab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab4": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4ab": {
+    "lastModified": "Sat, 05 Dec 2026 03:34:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab5": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5ab": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab6": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6ab": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab7": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7ab": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab8": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8ab": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ab9": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9ab": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=baa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bba": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bac": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cba": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bad": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dba": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bae": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eba": {
+    "lastModified": "Sun, 15 Nov 2026 01:47:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=baf": {
+    "lastModified": "Sat, 14 Nov 2026 10:36:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fba": {
+    "lastModified": "Sat, 14 Nov 2026 10:36:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bag": {
+    "lastModified": "Sat, 14 Nov 2026 10:36:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gba": {
+    "lastModified": "Sat, 14 Nov 2026 10:36:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bah": {
+    "lastModified": "Sat, 14 Nov 2026 10:36:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hba": {
+    "lastModified": "Sat, 14 Nov 2026 10:36:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bai": {
+    "lastModified": "Sat, 14 Nov 2026 10:36:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=baj": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:03 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bak": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bal": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:09 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bam": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ban": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:15 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bao": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:18 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bap": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:21 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=baq": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bar": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bas": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:30 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bat": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bau": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bav": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=baw": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bax": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:45 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=bay": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=baz": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba0": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba1": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba2": {
+    "lastModified": "Sat, 14 Nov 2026 10:37:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba3": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba4": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:06 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba5": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:09 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba6": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:12 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba7": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:15 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba8": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ba9": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:21 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9ba": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aca": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:24 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aac": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acb": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:27 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acc": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=cac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acd": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=dac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ace": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acf": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=fac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acg": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ach": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=hac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aci": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:48 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acj": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:51 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=ack": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:54 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acl": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=lac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acm": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=mac": {
+    "lastModified": "Sat, 14 Nov 2026 10:38:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acn": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=nac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:03 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aco": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:06 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acp": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=pac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acq": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:12 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acr": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=rac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:15 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acs": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=sac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=act": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=tac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acu": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:24 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acv": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:27 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acw": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=wac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:30 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=acx": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xac": {
+    "lastModified": "Sat, 14 Nov 2026 10:39:33 GMT"
+  },
+  "https://www.aibl.com.bd/payroll-privilege-services/": {
+    "lastModified": "Sat, 14 Nov 2026 10:47:35 GMT"
+  },
+  "https://www.aibl.com.bd/islamic-wallet/campaign/": {
+    "lastModified": "Sat, 14 Nov 2026 10:47:38 GMT"
+  },
+  "https://www.aibl.com.bd/islamic-wallet-sslcommerz-campaign/": {
+    "lastModified": "Tue, 24 Nov 2026 06:11:08 GMT"
+  },
+  "https://www.aibl.com.bd/islamic-wallet/ramadan-campaign-2025-2/": {
+    "lastModified": "Fri, 20 Nov 2026 03:14:50 GMT"
+  },
+  "https://www.aibl.com.bd/islamic-wallet/ramadan-campaign/": {
+    "lastModified": "Sun, 22 Nov 2026 02:14:24 GMT"
+  },
+  "https://www.aibl.com.bd/islamic-wallet/become-a-partner/": {
+    "lastModified": "Sat, 14 Nov 2026 10:47:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qq": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q0": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0q": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q1": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1q": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q2": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2q": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q3": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3q": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q4": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4q": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q5": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5q": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q6": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6q": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q7": {
+    "lastModified": "Sat, 05 Dec 2026 03:23:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7q": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q8": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8q": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:03 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=q9": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9q": {
+    "lastModified": "Sat, 05 Dec 2026 03:24:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=20": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=02": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=21": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=12": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=22": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=23": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=32": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=24": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=42": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=25": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=52": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=26": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=62": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=27": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=72": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=28": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=82": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=29": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=92": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=caa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aad": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=daa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aae": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=eaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aaf": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=faa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aag": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=gaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aah": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=haa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aai": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=iaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aaj": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=jaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aak": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=kaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aal": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=laa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aam": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=maa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aan": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=naa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aao": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=oaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aap": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=paa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aaq": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:20 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=qaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:22 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aar": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:23 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=raa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:25 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aas": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:26 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=saa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:28 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aat": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:29 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=taa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:31 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aau": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:32 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=uaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:34 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aav": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:35 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=vaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:37 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aaw": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:38 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=waa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aax": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=xaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aay": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:44 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=yaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:46 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aaz": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=zaa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa0": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=0aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa1": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=1aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa2": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=2aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa3": {
+    "lastModified": "Sat, 05 Dec 2026 03:32:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=3aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa4": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=4aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa5": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=5aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:07 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa6": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:08 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=6aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:10 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa7": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:11 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=7aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:13 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa8": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:14 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=8aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:16 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=aa9": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:17 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=9aa": {
+    "lastModified": "Sat, 05 Dec 2026 03:33:19 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=10": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:40 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=01": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:41 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=11": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:43 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=13": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:47 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=31": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:49 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=14": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:50 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=41": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:52 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=15": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:53 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=51": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:55 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=16": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:56 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=61": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:58 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=17": {
+    "lastModified": "Sat, 05 Dec 2026 03:30:59 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=71": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:01 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=18": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:02 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=81": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:04 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=19": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:05 GMT"
+  },
+  "https://offer-finder.com/api/brands?search=91": {
+    "lastModified": "Sat, 05 Dec 2026 03:31:07 GMT"
+  },
+  "https://jamunabankbd.com/wp-content/themes/finbank/assets/css/module-css/06-partner-section.css?ver=7.1.5": {
+    "etag": "\"87a-654202dea574c-gzip\"",
+    "lastModified": "Sat, 13 Jun 2026 10:37:26 GMT"
+  }
+}
